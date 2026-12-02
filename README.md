@@ -1,36 +1,23 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# The Wagging Tail
 
-## Getting Started
+Owner-review demo homepage for The Wagging Tail – Premium Pet Boarding by Pepper in CBD Belapur, Navi Mumbai.
 
-First, run the development server:
+## Run locally
 
-```bash
+```sh
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000. Use `npm run build` for a production build, then `npm start` to serve it.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Owner handoff
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- Replace all five illustrative Unsplash photos in `src/app/page.tsx` with owner-approved photographs. Each use is marked with a PLACEHOLDER comment; the gallery also discloses the illustrative imagery.
+- Confirm Shop No. 25. The current bio lists 25, while an older opening post listed 15. A TODO comment sits beside the shared address constant.
+- All booking buttons open WhatsApp. Phone, Instagram and Google Maps links use the supplied business information. There is no booking form, email address or booking backend.
+- Prices and service details come from the supplied verified brief. Unconfirmed policies direct visitors to WhatsApp.
 
-## Learn More
+## Implementation
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Next.js App Router, React and TypeScript; custom responsive CSS, Nunito headings and Manrope body typography. Native FAQ disclosures support keyboard interaction. The page includes a mobile menu, floating WhatsApp button, reduced-motion support, skip navigation, focus states, SEO metadata and a custom paw favicon.
